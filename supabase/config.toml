@@ -1,0 +1,13 @@
+project_id = "track-night"
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
+enable_anonymous_sign_ins = true
+
+[functions.telegram-auth]
+verify_jwt = false
+
+[functions.bot]
+verify_jwt = false
